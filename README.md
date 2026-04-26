@@ -1,6 +1,2 @@
-# Sierra-Madres.simple-html-js-project
-
-Group Members:
-Mikyla Jane R. Penaojas (Student C)
-Shonannie D. Regencia (Student A)
-Channelle Apostol (Student B)
+# Sierra-Madre
+Sierra Madre simple-html-js-project
